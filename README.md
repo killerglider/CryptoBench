@@ -170,7 +170,7 @@ We hypothesize the following findings:
 
 ## 📅 Project Timeline
 
-The project is executed over a 15-week period from August 25, 2025, to December 5, 2025.
+The project was executed over a 15-week period from August 25, 2025, to December 5, 2025.
 
 * **Phase 1: Research and Setup** (Weeks 1-3: Aug 25 – Sep 12)
 * **Phase 2: Implementation** (Weeks 4-7: Sep 15 – Oct 10)
